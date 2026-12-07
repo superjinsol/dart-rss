@@ -5,13 +5,27 @@
     <link>https://dart.fss.or.kr</link>
     <description>블로터 유통산업부 담당 기업 DART 공시 피드</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:06:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:29:12 +0000</lastBuildDate>
     <item>
-      <title>[GKL] 주주총회소집공고</title>
-      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000042</link>
-      <guid>20261207000042</guid>
+      <title>[오뚜기] 최대주주등소유주식변동신고서              </title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800478</link>
+      <guid>20261207800478</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
-      <description>GKL | 주주총회소집공고 | 접수일: 2026-12-07</description>
+      <description>오뚜기 | 최대주주등소유주식변동신고서               | 접수일: 2026-12-07</description>
+    </item>
+    <item>
+      <title>[강원랜드] 기업설명회(IR)개최(안내공시)              </title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800474</link>
+      <guid>20261207800474</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <description>강원랜드 | 기업설명회(IR)개최(안내공시)               | 접수일: 2026-12-07</description>
+    </item>
+    <item>
+      <title>[강원랜드] 임시주주총회결과              </title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800436</link>
+      <guid>20261207800436</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+      <description>강원랜드 | 임시주주총회결과               | 접수일: 2026-12-07</description>
     </item>
   </channel>
 </rss>

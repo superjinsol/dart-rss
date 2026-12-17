@@ -5,13 +5,27 @@
     <link>https://dart.fss.or.kr</link>
     <description>블로터 유통산업부 담당 기업 DART 공시 피드</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:05:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:49:14 +0000</lastBuildDate>
     <item>
-      <title>[한화] 약관에의한금융거래시계열금융회사의거래상대방의공시</title>
-      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000129</link>
-      <guid>20261217000129</guid>
+      <title>[오뚜기] 최대주주등소유주식변동신고서              </title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800242</link>
+      <guid>20261217800242</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
-      <description>한화 | 약관에의한금융거래시계열금융회사의거래상대방의공시 | 접수일: 2026-12-17</description>
+      <description>오뚜기 | 최대주주등소유주식변동신고서               | 접수일: 2026-12-17</description>
+    </item>
+    <item>
+      <title>[삼립] 주식등의대량보유상황보고서(일반)</title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000240</link>
+      <guid>20261217000240</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <description>삼립 | 주식등의대량보유상황보고서(일반) | 접수일: 2026-12-17</description>
+    </item>
+    <item>
+      <title>[매일유업] 자기주식처분결과보고서</title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000223</link>
+      <guid>20261217000223</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <description>매일유업 | 자기주식처분결과보고서 | 접수일: 2026-12-17</description>
     </item>
   </channel>
 </rss>

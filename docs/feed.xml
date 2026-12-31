@@ -5,13 +5,69 @@
     <link>https://dart.fss.or.kr</link>
     <description>블로터 유통산업부 담당 기업 DART 공시 피드</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:11:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:26:29 +0000</lastBuildDate>
     <item>
-      <title>[샘표식품] [기재정정]증권신고서(합병)</title>
-      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000339</link>
-      <guid>20261231000339</guid>
+      <title>[삼립] 최대주주등소유주식변동신고서              </title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800604</link>
+      <guid>20261231800604</guid>
       <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
-      <description>샘표식품 | [기재정정]증권신고서(합병) | 접수일: 2026-12-31</description>
+      <description>삼립 | 최대주주등소유주식변동신고서               | 접수일: 2026-12-31</description>
+    </item>
+    <item>
+      <title>[BGF] [기재정정]신규시설투자등(자회사의 주요경영사항)              </title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800603</link>
+      <guid>20261231800603</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>BGF | [기재정정]신규시설투자등(자회사의 주요경영사항)               | 접수일: 2026-12-31</description>
+    </item>
+    <item>
+      <title>[삼양홀딩스] 지주회사의자회사편입              </title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800596</link>
+      <guid>20261231800596</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>삼양홀딩스 | 지주회사의자회사편입               | 접수일: 2026-12-31</description>
+    </item>
+    <item>
+      <title>[BGF리테일] [기재정정]신규시설투자등              </title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800594</link>
+      <guid>20261231800594</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>BGF리테일 | [기재정정]신규시설투자등               | 접수일: 2026-12-31</description>
+    </item>
+    <item>
+      <title>[샘표] [기재정정]주요사항보고서(회사합병결정)(자회사의 주요경영사항)              </title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800451</link>
+      <guid>20261231800451</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>샘표 | [기재정정]주요사항보고서(회사합병결정)(자회사의 주요경영사항)               | 접수일: 2026-12-31</description>
+    </item>
+    <item>
+      <title>[삼립] 임원ㆍ주요주주특정증권등소유상황보고서</title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000502</link>
+      <guid>20261231000502</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>삼립 | 임원ㆍ주요주주특정증권등소유상황보고서 | 접수일: 2026-12-31</description>
+    </item>
+    <item>
+      <title>[샘표] [기재정정]주요사항보고서(회사합병결정)</title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000349</link>
+      <guid>20261231000349</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>샘표 | [기재정정]주요사항보고서(회사합병결정) | 접수일: 2026-12-31</description>
+    </item>
+    <item>
+      <title>[샘표식품] [첨부정정]주요사항보고서(회사합병결정)</title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000344</link>
+      <guid>20261231000344</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>샘표식품 | [첨부정정]주요사항보고서(회사합병결정) | 접수일: 2026-12-31</description>
+    </item>
+    <item>
+      <title>[샘표식품] [기재정정]주요사항보고서(회사합병결정)</title>
+      <link>https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000334</link>
+      <guid>20261231000334</guid>
+      <pubDate>Thu, 31 Dec 2026 09:00:00 +0900</pubDate>
+      <description>샘표식품 | [기재정정]주요사항보고서(회사합병결정) | 접수일: 2026-12-31</description>
     </item>
   </channel>
 </rss>
